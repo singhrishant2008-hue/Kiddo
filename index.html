@@ -1,0 +1,34 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Big Middle Finger</title>
+  <style>
+    html,body{
+      height:100%;
+      margin:0;
+      overflow:hidden;
+      background: black;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .emoji{
+      font-size: 40vmin;
+      line-height:1;
+      user-select:none;
+      opacity:0;
+      animation: fadeIn 1.5s ease-in-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="emoji">🖕</div>
+</body>
+</html>
